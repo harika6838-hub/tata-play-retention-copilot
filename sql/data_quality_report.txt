@@ -1,0 +1,39 @@
+TATA PLAY DATA QUALITY REPORT
+
+1. Subscribers
+Original rows: 2415
+Duplicate rows removed: 15
+Final rows: 2400
+
+Missing values:
+Age: 99
+Payment mode: 116
+Next cycle recharge: 516
+
+2. Recharges
+Original rows: 13055
+Duplicate rows removed: 60
+Final rows: 12995
+
+3. Plans
+Original rows: 6
+Duplicate rows removed: 0
+Final rows: 6
+
+4. SQLite Database
+Database: data/tataplay.db
+
+Tables:
+subscribers: 2400 rows
+recharges: 12995 rows
+plans: 6 rows
+
+5. SQL Analysis
+Total subscribers: 2400
+Active subscribers: 1886
+Churned subscribers: 514
+Churn rate: 21.42%
+
+Missing values were not imputed.
+Exact duplicate records were removed.
+City names and categorical values were standardized.

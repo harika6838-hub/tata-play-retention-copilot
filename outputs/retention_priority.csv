@@ -1,0 +1,16 @@
+subscriber_id,churn_probability,monthly_recharge_inr,expected_revenue_at_risk,priority_tier,recommended_action,segment_name
+TP00085,0.9885302390299834,1097.0,1084.4176722158918,High,Urgent personal retention call,Loyal & Engaged
+TP02032,0.8979313226669555,1146.0,1029.029295776331,High,Urgent personal retention call,Loyal & Engaged
+TP02228,0.913526552393969,1097.0,1002.1386279761839,High,Urgent personal retention call,Loyal & Engaged
+TP00807,0.8677145084161553,1146.0,994.400826644914,High,Urgent personal retention call,Loyal & Engaged
+TP00770,0.941834751546277,1048.0,987.0428196204983,High,Urgent personal retention call,Loyal & Engaged
+TP01420,0.9839667007977282,999.0,982.9827340969305,High,Urgent personal retention call,Low Engagement
+TP01647,0.9800885357592347,999.0,979.1084472234754,High,Urgent personal retention call,Low Engagement
+TP00909,0.9933961772030068,946.0,939.7527836340444,High,Urgent personal retention call,Loyal & Engaged
+TP00453,0.9314931103333766,999.0,930.5616172230432,High,Urgent personal retention call,Low Engagement
+TP00387,0.9699470850581892,946.0,917.5699424650469,High,Urgent personal retention call,Loyal & Engaged
+TP01102,0.7776871818007102,1146.0,891.2295103436138,High,Urgent personal retention call,Loyal & Engaged
+TP01063,0.8496569184007302,1048.0,890.4404504839653,High,Urgent personal retention call,Loyal & Engaged
+TP00696,0.8001526604582883,1097.0,877.7674685227422,High,Urgent personal retention call,Loyal & Engaged
+TP01015,0.8737184991461009,999.0,872.8447806469547,High,Urgent personal retention call,Loyal & Engaged
+TP01321,0.7927364918933638,1097.0,869.6319316070201,High,Urgent personal retention call,Loyal & Engaged
