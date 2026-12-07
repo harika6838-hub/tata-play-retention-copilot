@@ -15,6 +15,7 @@
 {"subscriber_id": "TP00322", "category": "plan_change", "urgency": 5, "wants_refund": false, "ticket_id": "T0015", "true_category": "plan_change"}
 {"subscriber_id": "TP02074", "category": "signal", "urgency": 4, "wants_refund": false, "ticket_id": "T0016", "true_category": "signal"}
 {"subscriber_id": "TP01832", "category": "plan_change", "urgency": 2, "wants_refund": false, "ticket_id": "T0017", "true_category": "plan_change"}
+{"subscriber_id": "TP00843", "category": "billing", "urgency": 3, "wants_refund": false, "ticket_id": "T0018", "true_category": "billing"}
 {"subscriber_id": "TP01529", "category": "signal", "urgency": 4, "wants_refund": false, "ticket_id": "T0019", "true_category": "signal"}
 {"subscriber_id": "TP00153", "category": "billing", "urgency": 4, "wants_refund": true, "ticket_id": "T0020", "true_category": "billing"}
 {"subscriber_id": null, "category": "plan_change", "urgency": 2, "wants_refund": false, "ticket_id": "T0021", "true_category": "plan_change"}
@@ -55,6 +56,7 @@
 {"subscriber_id": null, "category": "signal", "urgency": 5, "wants_refund": false, "ticket_id": "T0056", "true_category": "signal"}
 {"subscriber_id": null, "category": "plan_change", "urgency": 2, "wants_refund": false, "ticket_id": "T0057", "true_category": "plan_change"}
 {"subscriber_id": "TP01671", "category": "billing", "urgency": 2, "wants_refund": true, "ticket_id": "T0058", "true_category": "billing"}
+{"subscriber_id": "TP01790", "category": "billing", "urgency": 3, "wants_refund": false, "ticket_id": "T0059", "true_category": "signal"}
 {"subscriber_id": null, "category": "plan_change", "urgency": 2, "wants_refund": false, "ticket_id": "T0060", "true_category": "plan_change"}
 {"subscriber_id": null, "category": "signal", "urgency": 2, "wants_refund": false, "ticket_id": "T0061", "true_category": "signal"}
 {"subscriber_id": null, "category": "billing", "urgency": 4, "wants_refund": false, "ticket_id": "T0062", "true_category": "billing"}
@@ -99,6 +101,7 @@
 {"subscriber_id": "TP00552", "category": "signal", "urgency": 5, "wants_refund": false, "ticket_id": "T0101", "true_category": "signal"}
 {"subscriber_id": "TP01370", "category": "signal", "urgency": 2, "wants_refund": false, "ticket_id": "T0102", "true_category": "signal"}
 {"subscriber_id": null, "category": "signal", "urgency": 4, "wants_refund": false, "ticket_id": "T0103", "true_category": "signal"}
+{"subscriber_id": "TP00093", "category": "billing", "urgency": 3, "wants_refund": false, "ticket_id": "T0104", "true_category": "billing"}
 {"subscriber_id": "TP01672", "category": "billing", "urgency": 2, "wants_refund": false, "ticket_id": "T0105", "true_category": "billing"}
 {"subscriber_id": null, "category": "billing", "urgency": 2, "wants_refund": true, "ticket_id": "T0106", "true_category": "billing"}
 {"subscriber_id": null, "category": "signal", "urgency": 2, "wants_refund": false, "ticket_id": "T0107", "true_category": "signal"}
@@ -135,6 +138,7 @@
 {"subscriber_id": "TP00801", "category": "billing", "urgency": 5, "wants_refund": true, "ticket_id": "T0138", "true_category": "billing"}
 {"subscriber_id": "TP02382", "category": "plan_change", "urgency": 2, "wants_refund": false, "ticket_id": "T0139", "true_category": "plan_change"}
 {"subscriber_id": null, "category": "billing", "urgency": 2, "wants_refund": true, "ticket_id": "T0140", "true_category": "billing"}
+{"subscriber_id": "TP00534", "category": "billing", "urgency": 3, "wants_refund": false, "ticket_id": "T0141", "true_category": "billing"}
 {"subscriber_id": null, "category": "signal", "urgency": 5, "wants_refund": false, "ticket_id": "T0142", "true_category": "signal"}
 {"subscriber_id": "TP00881", "category": "cancellation", "urgency": 2, "wants_refund": false, "ticket_id": "T0143", "true_category": "cancellation"}
 {"subscriber_id": null, "category": "signal", "urgency": 4, "wants_refund": false, "ticket_id": "T0144", "true_category": "signal"}
